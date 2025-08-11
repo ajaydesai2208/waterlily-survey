@@ -1,0 +1,24 @@
+Project: Waterlily Survey App (MVP)
+
+Scope
+- Single hardcoded survey; one submission per email; read-only review.
+- Strong validation + simple progress bar.
+- No third-party auth, no TanStack Query for MVP.
+
+Frontend
+- Vite + React + TypeScript + Tailwind.
+- React Router for /start, /survey, /review.
+- React Hook Form + Zod.
+- Plain fetch; Vite dev proxy to /api.
+
+Backend
+- Node 20 + Express.
+- SQLite via Prisma.
+- Endpoints (to implement):
+  - POST /api/responses
+  - GET /api/responses/me?email=...
+
+Rationale
+- Keep scope tight for 2–3 hours; prioritize validation and some UX.
+- Hardcode survey on client; enforce one-per-email on server.
+

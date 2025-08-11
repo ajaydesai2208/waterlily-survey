@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+
+# Client build/cache
+client/dist/
+client/node_modules/
+client/.vite/
+
+# Server build/deps
+server/dist/
+server/node_modules/
+
+# Local env & DB
+server/.env
+server/prisma/dev.db
+
+# Editor/OS
+.vscode/
+.DS_Store
